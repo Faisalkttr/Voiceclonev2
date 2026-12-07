@@ -1,0 +1,6 @@
+streamlit>=1.40
+gradio_client
+numpy
+soundfile
+librosa
+noisereduce
